@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (December 2026 data refresh)
+- Added the circulating currencies the data lacked: CDF (Congolese franc), SLE (Sierra Leonean leone, 2022), VED (Venezuelan digital bolívar), XCG (Caribbean guilder, 2025) and ZWG (Zimbabwe Gold, 2024)
+- Removed the currencies ISO 4217 withdrew: ANG (replaced by XCG), BGN (Bulgaria adopted the euro on 1 January 2026), CUC (2021) and SLL (replaced by SLE)
+- Countries from CLDR: the euro gains Croatia, Bulgaria, Montenegro, Kosovo and the French overseas regions; the US dollar gains Zimbabwe, the British Virgin Islands, Turks and Caicos, the Caribbean Netherlands, the British Indian Ocean Territory and Haiti; JOD gains Palestine, GBP South Georgia
+- `decimalDigits` follows ISO 4217 minor units everywhere (IDR and IRR 0 → 2); `rounding` is the CLDR cash rounding step (CAD 0.05, DKK 0.5, HUF 5, SEK, NOK, CZK and others 1)
+- Banknotes and coins brought up to date for 74 currencies (new series, demonetised notes and coins, redenominations such as the Syrian pound in 2026)
+- `scripts/sync_iso_cldr.py` syncs the ISO and CLDR fields
+
+
 ### Added
 - Initial release of the World Currencies library
 - Support for 150+ world currencies with comprehensive data

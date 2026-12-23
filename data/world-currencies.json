@@ -40,11 +40,11 @@
     },
     "coins": {
       "frequent": [
+        "25 فلس",
         "50 فلس",
         "1 د.إ"
       ],
       "rare": [
-        "25 فلس",
         "1 فلس",
         "5 فلس",
         "10 فلس"
@@ -81,9 +81,6 @@
     },
     "banknotes": {
       "frequent": [
-        "1؋",
-        "2؋",
-        "5؋",
         "10؋",
         "20؋",
         "50؋",
@@ -138,18 +135,21 @@
         "2000 L",
         "5000 L"
       ],
-      "rare": []
+      "rare": [
+        "10000 L"
+      ]
     },
     "coins": {
       "frequent": [
-        "1 L",
         "5 L",
         "10 L",
         "20 L",
         "50 L",
         "100 L"
       ],
-      "rare": []
+      "rare": [
+        "1 L"
+      ]
     },
     "countries": [
       "AL"
@@ -167,7 +167,7 @@
     "symbol": "AMD",
     "symbolNative": "֏",
     "decimalDigits": 2,
-    "rounding": 0,
+    "rounding": 1,
     "flagCode": "am",
     "units": {
       "major": {
@@ -182,15 +182,17 @@
     },
     "banknotes": {
       "frequent": [
-        "500 ֏",
         "1000 ֏",
+        "2000 ֏",
         "5000 ֏",
         "10000 ֏",
         "20000 ֏",
-        "50000 ֏",
-        "100000 ֏"
+        "50000 ֏"
       ],
-      "rare": []
+      "rare": [
+        "500 ֏",
+        "100000 ֏"
+      ]
     },
     "coins": {
       "frequent": [
@@ -205,61 +207,6 @@
     },
     "countries": [
       "AM"
-    ]
-  },
-  "ANG": {
-    "name": "Netherlands Antillean Guilder",
-    "nameNative": "Gulden",
-    "namePlural": "Netherlands Antillean guilders",
-    "namePluralNative": "Gulden",
-    "iso": {
-      "code": "ANG",
-      "number": "532"
-    },
-    "symbol": "ANG",
-    "symbolNative": "ƒ",
-    "decimalDigits": 2,
-    "rounding": 0,
-    "flagCode": "cw",
-    "units": {
-      "major": {
-        "name": "guilder",
-        "symbol": "ƒ"
-      },
-      "minor": {
-        "name": "cent",
-        "symbol": "",
-        "majorValue": 0.01
-      }
-    },
-    "banknotes": {
-      "frequent": [
-        "ƒ10",
-        "ƒ25",
-        "ƒ50",
-        "ƒ100"
-      ],
-      "rare": [
-        "ƒ5",
-        "ƒ250"
-      ]
-    },
-    "coins": {
-      "frequent": [
-        "1 cent",
-        "5 cent",
-        "10 cent",
-        "25 cent",
-        "50 cent",
-        "ƒ1",
-        "ƒ2½",
-        "ƒ5"
-      ],
-      "rare": []
-    },
-    "countries": [
-      "CW",
-      "SX"
     ]
   },
   "AOA": {
@@ -289,25 +236,27 @@
     },
     "banknotes": {
       "frequent": [
-        "Kz10",
-        "Kz50",
-        "Kz100",
         "Kz200",
         "Kz500",
         "Kz1000",
-        "Kz2000"
+        "Kz2000",
+        "Kz5000"
       ],
       "rare": []
     },
     "coins": {
       "frequent": [
-        "Kz1",
-        "Kz2",
-        "Kz5",
-        "10 cêntimos",
-        "50 cêntimos"
+        "Kz10",
+        "Kz20",
+        "Kz50",
+        "Kz100",
+        "Kz200"
       ],
-      "rare": []
+      "rare": [
+        "50 cêntimos",
+        "Kz1",
+        "Kz5"
+      ]
     },
     "countries": [
       "AO"
@@ -340,29 +289,31 @@
     },
     "banknotes": {
       "frequent": [
+        "$1000",
+        "$2000",
+        "$10000",
+        "$20000"
+      ],
+      "rare": [
         "$10",
         "$20",
         "$50",
         "$100",
         "$200",
-        "$500",
-        "$1000",
-        "$2000"
-      ],
-      "rare": []
+        "$500"
+      ]
     },
     "coins": {
-      "frequent": [
-        "$1",
-        "$2",
-        "$5",
-        "$10"
-      ],
+      "frequent": [],
       "rare": [
         "5 centavos",
         "10 centavos",
         "25 centavos",
-        "50 centavos"
+        "50 centavos",
+        "$1",
+        "$2",
+        "$5",
+        "$10"
       ]
     },
     "countries": [
@@ -457,7 +408,7 @@
         "ƒ25",
         "ƒ50",
         "ƒ100",
-        "ƒ500"
+        "ƒ200"
       ],
       "rare": []
     },
@@ -560,10 +511,11 @@
         "10KM",
         "20KM",
         "50KM",
-        "100KM",
-        "200KM"
+        "100KM"
       ],
-      "rare": []
+      "rare": [
+        "200KM"
+      ]
     },
     "coins": {
       "frequent": [
@@ -619,13 +571,14 @@
     },
     "coins": {
       "frequent": [
-        "1 cent",
         "5 cent",
         "10 cent",
         "25 cent",
         "$1"
       ],
-      "rare": []
+      "rare": [
+        "1 cent"
+      ]
     },
     "countries": [
       "BB"
@@ -664,6 +617,7 @@
         "৳20",
         "৳50",
         "৳100",
+        "৳200",
         "৳500",
         "৳1000"
       ],
@@ -687,59 +641,6 @@
     },
     "countries": [
       "BD"
-    ]
-  },
-  "BGN": {
-    "name": "Bulgarian Lev",
-    "nameNative": "Лев",
-    "namePlural": "Bulgarian leva",
-    "namePluralNative": "Лева",
-    "iso": {
-      "code": "BGN",
-      "number": "975"
-    },
-    "symbol": "BGN",
-    "symbolNative": "лв",
-    "decimalDigits": 2,
-    "rounding": 0,
-    "flagCode": "bg",
-    "units": {
-      "major": {
-        "name": "lev",
-        "symbol": "лв"
-      },
-      "minor": {
-        "name": "stotinka",
-        "symbol": "ст",
-        "majorValue": 0.01
-      }
-    },
-    "banknotes": {
-      "frequent": [
-        "2 лв",
-        "5 лв",
-        "10 лв",
-        "20 лв",
-        "50 лв",
-        "100 лв"
-      ],
-      "rare": []
-    },
-    "coins": {
-      "frequent": [
-        "1 ст",
-        "2 ст",
-        "5 ст",
-        "10 ст",
-        "20 ст",
-        "50 ст",
-        "1 лв",
-        "2 лв"
-      ],
-      "rare": []
-    },
-    "countries": [
-      "BG"
     ]
   },
   "BHD": {
@@ -783,10 +684,11 @@
         "10 fils",
         "25 fils",
         "50 fils",
-        "100 fils",
-        "500 fils"
+        "100 fils"
       ],
-      "rare": []
+      "rare": [
+        "500 fils"
+      ]
     },
     "countries": [
       "BH"
@@ -826,10 +728,7 @@
         "5000 FBu",
         "10000 FBu"
       ],
-      "rare": [
-        "20 FBu",
-        "50 FBu"
-      ]
+      "rare": []
     },
     "coins": {
       "frequent": [
@@ -931,8 +830,6 @@
         "$100"
       ],
       "rare": [
-        "$20",
-        "$25",
         "$500",
         "$1000",
         "$10000"
@@ -940,13 +837,14 @@
     },
     "coins": {
       "frequent": [
-        "1 sen",
         "5 sen",
         "10 sen",
         "20 sen",
         "50 sen"
       ],
-      "rare": []
+      "rare": [
+        "1 sen"
+      ]
     },
     "countries": [
       "BN"
@@ -1096,7 +994,6 @@
     },
     "coins": {
       "frequent": [
-        "1 cent",
         "5 cent",
         "10 cent",
         "25 cent"
@@ -1105,8 +1002,7 @@
         "15 cent",
         "50 cent",
         "$1",
-        "$2",
-        "$5"
+        "$2"
       ]
     },
     "countries": [
@@ -1250,10 +1146,11 @@
         "20 Br",
         "50 Br",
         "100 Br",
-        "200 Br",
-        "500 Br"
+        "200 Br"
       ],
-      "rare": []
+      "rare": [
+        "500 Br"
+      ]
     },
     "coins": {
       "frequent": [
@@ -1315,8 +1212,7 @@
         "10 cent",
         "25 cent",
         "50 cent",
-        "$1",
-        "$2"
+        "$1"
       ],
       "rare": []
     },
@@ -1336,7 +1232,7 @@
     "symbol": "CAD",
     "symbolNative": "$",
     "decimalDigits": 2,
-    "rounding": 0,
+    "rounding": 0.05,
     "flagCode": "ca",
     "units": {
       "major": {
@@ -1374,6 +1270,52 @@
     },
     "countries": [
       "CA"
+    ]
+  },
+  "CDF": {
+    "name": "Congolese Franc",
+    "nameNative": "Franc congolais",
+    "namePlural": "Congolese francs",
+    "namePluralNative": "Francs congolais",
+    "iso": {
+      "code": "CDF",
+      "number": "976"
+    },
+    "symbol": "CDF",
+    "symbolNative": "FC",
+    "decimalDigits": 2,
+    "rounding": 0,
+    "flagCode": "cd",
+    "units": {
+      "major": {
+        "name": "franc",
+        "symbol": "FC"
+      },
+      "minor": {
+        "name": "centime",
+        "symbol": "",
+        "majorValue": 0.01
+      }
+    },
+    "banknotes": {
+      "frequent": [
+        "50 FC",
+        "100 FC",
+        "200 FC",
+        "500 FC",
+        "1000 FC",
+        "5000 FC",
+        "10000 FC",
+        "20000 FC"
+      ],
+      "rare": []
+    },
+    "coins": {
+      "frequent": [],
+      "rare": []
+    },
+    "countries": [
+      "CD"
     ]
   },
   "CHF": {
@@ -1466,14 +1408,15 @@
     },
     "coins": {
       "frequent": [
-        "$1",
-        "$5",
         "$10",
         "$50",
         "$100",
         "$500"
       ],
-      "rare": []
+      "rare": [
+        "$1",
+        "$5"
+      ]
     },
     "countries": [
       "CL"
@@ -1514,19 +1457,21 @@
         "¥100"
       ],
       "rare": [
-        "¥2"
+        "1 jiao",
+        "5 jiao"
       ]
     },
     "coins": {
       "frequent": [
-        "1 fen",
-        "2 fen",
-        "5 fen",
         "1 jiao",
         "5 jiao",
         "¥1"
       ],
-      "rare": []
+      "rare": [
+        "1 fen",
+        "2 fen",
+        "5 fen"
+      ]
     },
     "countries": [
       "CN"
@@ -1559,7 +1504,6 @@
     },
     "banknotes": {
       "frequent": [
-        "$1000",
         "$2000",
         "$5000",
         "$10000",
@@ -1567,12 +1511,12 @@
         "$50000",
         "$100000"
       ],
-      "rare": []
+      "rare": [
+        "$1000"
+      ]
     },
     "coins": {
       "frequent": [
-        "$20",
-        "$50",
         "$100",
         "$200",
         "$500",
@@ -1580,7 +1524,9 @@
       ],
       "rare": [
         "$5",
-        "$10"
+        "$10",
+        "$20",
+        "$50"
       ]
     },
     "countries": [
@@ -1599,7 +1545,7 @@
     "symbol": "CRC",
     "symbolNative": "₡",
     "decimalDigits": 2,
-    "rounding": 0,
+    "rounding": 1,
     "flagCode": "cr",
     "units": {
       "major": {
@@ -1618,14 +1564,14 @@
         "₡2000",
         "₡5000",
         "₡10000",
-        "₡20000",
-        "₡50000"
+        "₡20000"
       ],
-      "rare": []
+      "rare": [
+        "₡50000"
+      ]
     },
     "coins": {
       "frequent": [
-        "₡5",
         "₡10",
         "₡25",
         "₡50",
@@ -1636,60 +1582,6 @@
     },
     "countries": [
       "CR"
-    ]
-  },
-  "CUC": {
-    "name": "Cuban Convertible Peso",
-    "nameNative": "Cuban Convertible Peso",
-    "namePlural": "Cuban Convertible Pesos",
-    "namePluralNative": "Cuban Convertible Pesos",
-    "iso": {
-      "code": "CUC",
-      "number": "931"
-    },
-    "symbol": "CUC",
-    "symbolNative": "$",
-    "decimalDigits": 2,
-    "rounding": 0,
-    "flagCode": null,
-    "units": {
-      "major": {
-        "name": "convertible peso",
-        "symbol": "$"
-      },
-      "minor": {
-        "name": "centavo",
-        "symbol": "¢",
-        "majorValue": 0.01
-      }
-    },
-    "banknotes": {
-      "frequent": [
-        "$1",
-        "$3",
-        "$5",
-        "$10",
-        "$20",
-        "$50",
-        "$100"
-      ],
-      "rare": []
-    },
-    "coins": {
-      "frequent": [
-        "1¢",
-        "5¢",
-        "10¢",
-        "25¢",
-        "50¢",
-        "$1"
-      ],
-      "rare": [
-        "$5"
-      ]
-    },
-    "countries": [
-      "CU"
     ]
   },
   "CUP": {
@@ -1725,7 +1617,14 @@
         "$10",
         "$20",
         "$50",
-        "$100"
+        "$100",
+        "$200",
+        "$500",
+        "$1000",
+        "$2000",
+        "$5000",
+        "$10000",
+        "$20000"
       ],
       "rare": []
     },
@@ -1781,14 +1680,15 @@
     },
     "coins": {
       "frequent": [
-        "$1",
         "$5",
         "$10",
         "$20",
         "$50",
         "$100"
       ],
-      "rare": []
+      "rare": [
+        "$1"
+      ]
     },
     "countries": [
       "CV"
@@ -1806,7 +1706,7 @@
     "symbol": "CZK",
     "symbolNative": "Kč",
     "decimalDigits": 2,
-    "rounding": 0,
+    "rounding": 1,
     "flagCode": "cz",
     "units": {
       "major": {
@@ -1825,10 +1725,11 @@
         "200 Kč",
         "500 Kč",
         "1000 Kč",
-        "2000 Kč",
-        "5000 Kč"
+        "2000 Kč"
       ],
-      "rare": []
+      "rare": [
+        "5000 Kč"
+      ]
     },
     "coins": {
       "frequent": [
@@ -1877,9 +1778,7 @@
         "5000 Fdj",
         "10000 Fdj"
       ],
-      "rare": [
-        "40 Fdj"
-      ]
+      "rare": []
     },
     "coins": {
       "frequent": [
@@ -1911,7 +1810,7 @@
     "symbol": "DKK",
     "symbolNative": "kr",
     "decimalDigits": 2,
-    "rounding": 0,
+    "rounding": 0.5,
     "flagCode": "dk",
     "units": {
       "major": {
@@ -2189,14 +2088,15 @@
     },
     "banknotes": {
       "frequent": [
-        "1 Br",
         "5 Br",
         "10 Br",
         "50 Br",
         "100 Br",
         "200 Br"
       ],
-      "rare": []
+      "rare": [
+        "1 Br"
+      ]
     },
     "coins": {
       "frequent": [
@@ -2288,7 +2188,21 @@
       "ES",
       "MC",
       "SM",
-      "VA"
+      "VA",
+      "AX",
+      "BG",
+      "BL",
+      "GF",
+      "GP",
+      "HR",
+      "ME",
+      "MF",
+      "MQ",
+      "PM",
+      "RE",
+      "TF",
+      "XK",
+      "YT"
     ]
   },
   "FJD": {
@@ -2448,7 +2362,8 @@
       "GB",
       "GG",
       "IM",
-      "JE"
+      "JE",
+      "GS"
     ]
   },
   "GEL": {
@@ -2492,8 +2407,6 @@
     },
     "coins": {
       "frequent": [
-        "1 tetri",
-        "2 tetri",
         "5 tetri",
         "10 tetri",
         "20 tetri",
@@ -2591,10 +2504,11 @@
         "£5",
         "£10",
         "£20",
-        "£50",
-        "£100"
+        "£50"
       ],
-      "rare": []
+      "rare": [
+        "£100"
+      ]
     },
     "coins": {
       "frequent": [
@@ -2692,16 +2606,17 @@
     },
     "banknotes": {
       "frequent": [
-        "100 FG",
         "500 FG",
         "1000 FG",
+        "2000 FG",
         "5000 FG",
         "10000 FG",
         "20000 FG"
       ],
       "rare": [
         "25 FG",
-        "50 FG"
+        "50 FG",
+        "100 FG"
       ]
     },
     "coins": {
@@ -2759,14 +2674,15 @@
     },
     "coins": {
       "frequent": [
-        "1 centavo",
         "5 centavo",
         "10 centavo",
         "25 centavo",
         "50 centavo",
         "Q1"
       ],
-      "rare": []
+      "rare": [
+        "1 centavo"
+      ]
     },
     "countries": [
       "GT"
@@ -2784,7 +2700,7 @@
     "symbol": "GYD",
     "symbolNative": "$",
     "decimalDigits": 2,
-    "rounding": 0,
+    "rounding": 1,
     "flagCode": "gy",
     "units": {
       "major": {
@@ -2863,10 +2779,11 @@
         "50 cent",
         "$1",
         "$2",
-        "$5",
-        "$10"
+        "$5"
       ],
-      "rare": []
+      "rare": [
+        "$10"
+      ]
     },
     "countries": [
       "HK"
@@ -2906,6 +2823,7 @@
         "L20",
         "L50",
         "L100",
+        "L200",
         "L500"
       ],
       "rare": []
@@ -2993,7 +2911,7 @@
     "symbol": "HUF",
     "symbolNative": "Ft",
     "decimalDigits": 2,
-    "rounding": 0,
+    "rounding": 5,
     "flagCode": "hu",
     "units": {
       "major": {
@@ -3043,7 +2961,7 @@
     },
     "symbol": "IDR",
     "symbolNative": "Rp",
-    "decimalDigits": 0,
+    "decimalDigits": 2,
     "rounding": 0,
     "flagCode": "id",
     "units": {
@@ -3127,9 +3045,7 @@
         "₪5",
         "₪10"
       ],
-      "rare": [
-        "5 agorot"
-      ]
+      "rare": []
     },
     "countries": [
       "IL",
@@ -3163,23 +3079,27 @@
     },
     "banknotes": {
       "frequent": [
-        "₹5",
         "₹10",
         "₹20",
         "₹50",
         "₹100",
         "₹200",
-        "₹500",
-        "₹2000"
+        "₹500"
       ],
-      "rare": []
+      "rare": [
+        "₹1",
+        "₹2",
+        "₹5",
+        "₹2000"
+      ]
     },
     "coins": {
       "frequent": [
         "₹1",
         "₹2",
         "₹5",
-        "₹10"
+        "₹10",
+        "₹20"
       ],
       "rare": [
         "50p"
@@ -3250,7 +3170,7 @@
     },
     "symbol": "IRR",
     "symbolNative": "﷼",
-    "decimalDigits": 0,
+    "decimalDigits": 2,
     "rounding": 0,
     "flagCode": "ir",
     "units": {
@@ -3271,16 +3191,18 @@
         "50000 ﷼",
         "100000 ﷼",
         "500000 ﷼",
-        "1000000 ﷼"
+        "1000000 ﷼",
+        "2000000 ﷼",
+        "5000000 ﷼",
+        "10000000 ﷼"
       ],
       "rare": []
     },
     "coins": {
       "frequent": [
-        "5000 ﷼",
-        "10000 ﷼",
-        "20000 ﷼",
-        "50000 ﷼"
+        "1000 ﷼",
+        "2000 ﷼",
+        "5000 ﷼"
       ],
       "rare": []
     },
@@ -3368,6 +3290,7 @@
         "$100",
         "$500",
         "$1000",
+        "$2000",
         "$5000"
       ],
       "rare": []
@@ -3379,11 +3302,7 @@
         "$10",
         "$20"
       ],
-      "rare": [
-        "1c",
-        "10c",
-        "25c"
-      ]
+      "rare": []
     },
     "countries": [
       "JM"
@@ -3426,19 +3345,21 @@
     },
     "coins": {
       "frequent": [
-        "1/2 piastre",
         "1 piastre",
-        "2.5 piastre",
         "5 piastre",
         "10 piastre",
         "1/4 د.ا",
-        "1/2 د.ا",
-        "1 د.ا"
+        "1/2 د.ا"
       ],
-      "rare": []
+      "rare": [
+        "1/2 piastre",
+        "2.5 piastre",
+        "1 د.ا"
+      ]
     },
     "countries": [
-      "JO"
+      "JO",
+      "PS"
     ]
   },
   "JPY": {
@@ -3582,15 +3503,16 @@
     },
     "coins": {
       "frequent": [
-        "1 tyiyn",
-        "10 tyiyn",
-        "50 tyiyn",
         "1 с",
         "3 с",
         "5 с",
         "10 с"
       ],
-      "rare": []
+      "rare": [
+        "1 tyiyn",
+        "10 tyiyn",
+        "50 tyiyn"
+      ]
     },
     "countries": [
       "KG"
@@ -3624,6 +3546,7 @@
     "banknotes": {
       "frequent": [
         "៛100",
+        "៛200",
         "៛500",
         "៛1000",
         "៛2000",
@@ -3638,13 +3561,13 @@
       ]
     },
     "coins": {
-      "frequent": [
+      "frequent": [],
+      "rare": [
         "៛50",
         "៛100",
         "៛200",
         "៛500"
-      ],
-      "rare": []
+      ]
     },
     "countries": [
       "KH"
@@ -3730,9 +3653,6 @@
     },
     "banknotes": {
       "frequent": [
-        "₩5",
-        "₩10",
-        "₩50",
         "₩100",
         "₩200",
         "₩500",
@@ -3740,17 +3660,21 @@
         "₩2000",
         "₩5000"
       ],
-      "rare": []
+      "rare": [
+        "₩5",
+        "₩10",
+        "₩50"
+      ]
     },
     "coins": {
-      "frequent": [
+      "frequent": [],
+      "rare": [
         "1 chon",
         "5 chon",
         "10 chon",
         "50 chon",
         "₩1"
-      ],
-      "rare": []
+      ]
     },
     "countries": [
       "KP"
@@ -3932,7 +3856,6 @@
     },
     "banknotes": {
       "frequent": [
-        "₸200",
         "₸500",
         "₸1000",
         "₸2000",
@@ -3940,12 +3863,12 @@
         "₸10000",
         "₸20000"
       ],
-      "rare": []
+      "rare": [
+        "₸200"
+      ]
     },
     "coins": {
       "frequent": [
-        "₸1",
-        "₸2",
         "₸5",
         "₸10",
         "₸20",
@@ -3953,7 +3876,10 @@
         "₸100",
         "₸200"
       ],
-      "rare": []
+      "rare": [
+        "₸1",
+        "₸2"
+      ]
     },
     "countries": [
       "KZ"
@@ -4036,24 +3962,24 @@
     },
     "banknotes": {
       "frequent": [
-        "ل.ل1000",
         "ل.ل5000",
         "ل.ل10000",
         "ل.ل20000",
         "ل.ل50000",
         "ل.ل100000"
       ],
-      "rare": []
+      "rare": [
+        "ل.ل1000"
+      ]
     },
     "coins": {
-      "frequent": [
-        "ل.ل250",
-        "ل.ل500"
-      ],
+      "frequent": [],
       "rare": [
         "ل.ل25",
         "ل.ل50",
-        "ل.ل100"
+        "ل.ل100",
+        "ل.ل250",
+        "ل.ل500"
       ]
     },
     "countries": [
@@ -4142,23 +4068,28 @@
     },
     "banknotes": {
       "frequent": [
-        "$5",
-        "$10",
         "$20",
         "$50",
-        "$100"
+        "$100",
+        "$500",
+        "$1000"
       ],
-      "rare": []
+      "rare": [
+        "$5",
+        "$10"
+      ]
     },
     "coins": {
       "frequent": [
-        "$1"
+        "$5",
+        "$10"
       ],
       "rare": [
         "5 cents",
         "10 cents",
         "25 cents",
-        "50 cents"
+        "50 cents",
+        "$1"
       ]
     },
     "countries": [
@@ -4202,14 +4133,18 @@
     },
     "coins": {
       "frequent": [
-        "1s",
-        "2s",
         "5s",
+        "10s",
+        "20s",
+        "50s",
         "L1",
         "L2",
         "L5"
       ],
-      "rare": []
+      "rare": [
+        "1s",
+        "2s"
+      ]
     },
     "countries": [
       "LS"
@@ -4348,9 +4283,6 @@
     },
     "banknotes": {
       "frequent": [
-        "L1",
-        "L5",
-        "L10",
         "L20",
         "L50",
         "L100",
@@ -4358,19 +4290,26 @@
         "L500",
         "L1000"
       ],
-      "rare": []
+      "rare": [
+        "L1",
+        "L5",
+        "L10"
+      ]
     },
     "coins": {
       "frequent": [
+        "L1",
+        "L2",
+        "L5",
+        "L10"
+      ],
+      "rare": [
         "1 ban",
         "5 ban",
         "10 ban",
         "25 ban",
-        "50 ban",
-        "L1",
-        "L5"
-      ],
-      "rare": []
+        "50 ban"
+      ]
     },
     "countries": [
       "MD"
@@ -4411,19 +4350,24 @@
         "Ar5000",
         "Ar10000"
       ],
-      "rare": []
+      "rare": [
+        "Ar20000"
+      ]
     },
     "coins": {
       "frequent": [
-        "Ar1",
-        "Ar2",
-        "Ar4",
-        "Ar5",
         "Ar10",
         "Ar20",
         "Ar50"
       ],
-      "rare": []
+      "rare": [
+        "1 iraimbilanja",
+        "2 iraimbilanja",
+        "Ar1",
+        "Ar2",
+        "Ar4",
+        "Ar5"
+      ]
     },
     "countries": [
       "MG"
@@ -4548,7 +4492,7 @@
     "symbol": "MNT",
     "symbolNative": "₮",
     "decimalDigits": 2,
-    "rounding": 0,
+    "rounding": 1,
     "flagCode": "mn",
     "units": {
       "major": {
@@ -4623,20 +4567,24 @@
         "P20",
         "P50",
         "P100",
-        "P500",
-        "P1000"
+        "P500"
       ],
-      "rare": []
+      "rare": [
+        "P1000"
+      ]
     },
     "coins": {
       "frequent": [
         "10 avos",
         "50 avos",
         "P1",
-        "P2",
         "P5"
       ],
-      "rare": []
+      "rare": [
+        "20 avos",
+        "P2",
+        "P10"
+      ]
     },
     "countries": [
       "MO"
@@ -4654,7 +4602,7 @@
     "symbol": "MRU",
     "symbolNative": "UM",
     "decimalDigits": 2,
-    "rounding": 0,
+    "rounding": 0.2,
     "flagCode": "mr",
     "units": {
       "major": {
@@ -4669,6 +4617,7 @@
     },
     "banknotes": {
       "frequent": [
+        "UM20",
         "UM50",
         "UM100",
         "UM200",
@@ -4685,7 +4634,9 @@
         "UM10",
         "UM20"
       ],
-      "rare": []
+      "rare": [
+        "1 khoums"
+      ]
     },
     "countries": [
       "MR"
@@ -4703,7 +4654,7 @@
     "symbol": "MUR",
     "symbolNative": "₨",
     "decimalDigits": 2,
-    "rounding": 0,
+    "rounding": 1,
     "flagCode": "mu",
     "units": {
       "major": {
@@ -4772,27 +4723,30 @@
     },
     "banknotes": {
       "frequent": [
+        ".ރ5",
         ".ރ10",
         ".ރ20",
         ".ރ50",
         ".ރ100",
-        ".ރ500",
-        ".ރ1000"
+        ".ރ500"
       ],
-      "rare": []
+      "rare": [
+        ".ރ1000"
+      ]
     },
     "coins": {
       "frequent": [
-        "1 laari",
-        "2 laari",
-        "5 laari",
-        "10 laari",
-        "25 laari",
         "50 laari",
         ".ރ1",
         ".ރ2"
       ],
-      "rare": []
+      "rare": [
+        "1 laari",
+        "2 laari",
+        "5 laari",
+        "10 laari",
+        "25 laari"
+      ]
     },
     "countries": [
       "MV"
@@ -4825,8 +4779,6 @@
     },
     "banknotes": {
       "frequent": [
-        "MK20",
-        "MK50",
         "MK100",
         "MK200",
         "MK500",
@@ -4834,14 +4786,16 @@
         "MK2000",
         "MK5000"
       ],
-      "rare": []
+      "rare": [
+        "MK20",
+        "MK50"
+      ]
     },
     "coins": {
       "frequent": [
-        "MK1",
-        "MK2",
-        "MK5",
-        "MK10"
+        "MK10",
+        "MK20",
+        "MK50"
       ],
       "rare": [
         "1 tambala",
@@ -4849,7 +4803,10 @@
         "5 tambala",
         "10 tambala",
         "20 tambala",
-        "50 tambala"
+        "50 tambala",
+        "MK1",
+        "MK2",
+        "MK5"
       ]
     },
     "countries": [
@@ -4945,7 +4902,9 @@
         "RM50",
         "RM100"
       ],
-      "rare": []
+      "rare": [
+        "RM2"
+      ]
     },
     "coins": {
       "frequent": [
@@ -4954,7 +4913,9 @@
         "20 sen",
         "50 sen"
       ],
-      "rare": []
+      "rare": [
+        "1 sen"
+      ]
     },
     "countries": [
       "MY"
@@ -5056,6 +5017,7 @@
         "$5",
         "$10",
         "10c",
+        "20c",
         "50c"
       ],
       "rare": [
@@ -5182,7 +5144,7 @@
     "symbol": "NOK",
     "symbolNative": "kr",
     "decimalDigits": 2,
-    "rounding": 0,
+    "rounding": 1,
     "flagCode": "no",
     "units": {
       "major": {
@@ -5200,10 +5162,11 @@
         "50 kr",
         "100 kr",
         "200 kr",
-        "500 kr",
-        "1000 kr"
+        "500 kr"
       ],
-      "rare": []
+      "rare": [
+        "1000 kr"
+      ]
     },
     "coins": {
       "frequent": [
@@ -5255,21 +5218,24 @@
         "₨500",
         "₨1000"
       ],
-      "rare": []
+      "rare": [
+        "₨1",
+        "₨2"
+      ]
     },
     "coins": {
       "frequent": [
         "₨1",
-        "₨2",
-        "₨5",
-        "₨10"
+        "₨2"
       ],
       "rare": [
         "1 paisa",
         "5 paisa",
         "10 paisa",
         "25 paisa",
-        "50 paisa"
+        "50 paisa",
+        "₨5",
+        "₨10"
       ]
     },
     "countries": [
@@ -5456,14 +5422,14 @@
         "S/10",
         "S/20",
         "S/50",
-        "S/100",
-        "S/200"
+        "S/100"
       ],
-      "rare": []
+      "rare": [
+        "S/200"
+      ]
     },
     "coins": {
       "frequent": [
-        "5 céntimos",
         "10 céntimos",
         "20 céntimos",
         "50 céntimos",
@@ -5471,9 +5437,7 @@
         "S/2",
         "S/5"
       ],
-      "rare": [
-        "1 céntimo"
-      ]
+      "rare": []
     },
     "countries": [
       "PE"
@@ -5557,13 +5521,13 @@
     },
     "banknotes": {
       "frequent": [
-        "₱20",
         "₱50",
         "₱100",
         "₱500",
         "₱1000"
       ],
       "rare": [
+        "₱20",
         "₱200"
       ]
     },
@@ -5572,7 +5536,8 @@
         "25 centavos",
         "₱1",
         "₱5",
-        "₱10"
+        "₱10",
+        "₱20"
       ],
       "rare": [
         "1 centavo",
@@ -5595,7 +5560,7 @@
     "symbol": "PKR",
     "symbolNative": "₨",
     "decimalDigits": 2,
-    "rounding": 0,
+    "rounding": 1,
     "flagCode": "pk",
     "units": {
       "major": {
@@ -5615,11 +5580,10 @@
         "₨50",
         "₨100",
         "₨500",
-        "₨1000"
-      ],
-      "rare": [
+        "₨1000",
         "₨5000"
-      ]
+      ],
+      "rare": []
     },
     "coins": {
       "frequent": [
@@ -5769,6 +5733,7 @@
         "ر.ق10",
         "ر.ق50",
         "ر.ق100",
+        "ر.ق200",
         "ر.ق500"
       ],
       "rare": []
@@ -5818,6 +5783,7 @@
         "1 lei",
         "5 lei",
         "10 lei",
+        "20 lei",
         "50 lei",
         "100 lei",
         "200 lei"
@@ -5828,12 +5794,13 @@
     },
     "coins": {
       "frequent": [
-        "1 ban",
         "5 bani",
         "10 bani",
         "50 bani"
       ],
-      "rare": []
+      "rare": [
+        "1 ban"
+      ]
     },
     "countries": [
       "RO"
@@ -5851,7 +5818,7 @@
     "symbol": "RSD",
     "symbolNative": "дин",
     "decimalDigits": 2,
-    "rounding": 0,
+    "rounding": 1,
     "flagCode": "rs",
     "units": {
       "major": {
@@ -5883,11 +5850,12 @@
       "frequent": [
         "1 дин",
         "2 дин",
-        "5 дин",
+        "5 дин"
+      ],
+      "rare": [
         "10 дин",
         "20 дин"
-      ],
-      "rare": []
+      ]
     },
     "countries": [
       "RS"
@@ -5929,21 +5897,23 @@
         "₽5000"
       ],
       "rare": [
+        "₽5",
         "₽10"
       ]
     },
     "coins": {
       "frequent": [
-        "1 к",
-        "5 к",
-        "10 к",
-        "50 к",
         "₽1",
         "₽2",
         "₽5",
         "₽10"
       ],
-      "rare": []
+      "rare": [
+        "1 к",
+        "5 к",
+        "10 к",
+        "50 к"
+      ]
     },
     "countries": [
       "RU"
@@ -6179,7 +6149,6 @@
     },
     "banknotes": {
       "frequent": [
-        "ج.س.1",
         "ج.س.2",
         "ج.س.5",
         "ج.س.10",
@@ -6187,9 +6156,13 @@
         "ج.س.50",
         "ج.س.100",
         "ج.س.200",
-        "ج.س.500"
+        "ج.س.500",
+        "ج.س.1000",
+        "ج.س.2000"
       ],
-      "rare": []
+      "rare": [
+        "ج.س.1"
+      ]
     },
     "coins": {
       "frequent": [
@@ -6197,7 +6170,8 @@
         "5 piastres",
         "10 piastres",
         "20 piastres",
-        "50 piastres"
+        "50 piastres",
+        "ج.س.1"
       ],
       "rare": []
     },
@@ -6217,7 +6191,7 @@
     "symbol": "SEK",
     "symbolNative": "kr",
     "decimalDigits": 2,
-    "rounding": 0,
+    "rounding": 1,
     "flagCode": "se",
     "units": {
       "major": {
@@ -6357,16 +6331,16 @@
       "SH"
     ]
   },
-  "SLL": {
-    "name": "Sierra Leonean Leone (Old)",
+  "SLE": {
+    "name": "Sierra Leonean Leone",
     "nameNative": "Leone",
     "namePlural": "Sierra Leonean leones",
     "namePluralNative": "Leones",
     "iso": {
-      "code": "SLL",
-      "number": "694"
+      "code": "SLE",
+      "number": "925"
     },
-    "symbol": "SLL",
+    "symbol": "SLE",
     "symbolNative": "Le",
     "decimalDigits": 2,
     "rounding": 0,
@@ -6384,22 +6358,23 @@
     },
     "banknotes": {
       "frequent": [
-        "Le1000",
-        "Le2000",
-        "Le5000",
-        "Le10000",
-        "Le20000"
+        "Le1",
+        "Le2",
+        "Le5",
+        "Le10",
+        "Le20"
       ],
       "rare": []
     },
     "coins": {
-      "frequent": [
-        "Le10",
-        "Le50",
-        "Le100",
-        "Le500"
-      ],
-      "rare": []
+      "frequent": [],
+      "rare": [
+        "1 cent",
+        "5 cents",
+        "10 cents",
+        "25 cents",
+        "50 cents"
+      ]
     },
     "countries": [
       "SL"
@@ -6490,7 +6465,9 @@
         "$10",
         "$20",
         "$50",
-        "$100"
+        "$100",
+        "$200",
+        "$500"
       ],
       "rare": []
     },
@@ -6500,8 +6477,8 @@
         "5 cents",
         "10 cents",
         "25 cents",
-        "50 cents",
-        "$1"
+        "$1",
+        "$2.5"
       ],
       "rare": []
     },
@@ -6639,24 +6616,17 @@
     },
     "banknotes": {
       "frequent": [
+        "ل.س10",
+        "ل.س25",
         "ل.س50",
         "ل.س100",
         "ل.س200",
-        "ل.س500",
-        "ل.س1000",
-        "ل.س2000",
-        "ل.س5000"
+        "ل.س500"
       ],
       "rare": []
     },
     "coins": {
-      "frequent": [
-        "ل.س1",
-        "ل.س2",
-        "ل.س5",
-        "ل.س10",
-        "ل.س25"
-      ],
+      "frequent": [],
       "rare": []
     },
     "countries": [
@@ -6794,22 +6764,25 @@
     },
     "banknotes": {
       "frequent": [
-        "SM1",
-        "SM3",
-        "SM5",
         "SM10",
         "SM20",
         "SM50",
-        "SM100"
+        "SM100",
+        "SM200",
+        "SM500"
       ],
-      "rare": []
+      "rare": [
+        "1 diram",
+        "5 diram",
+        "20 diram",
+        "50 diram",
+        "SM1",
+        "SM3",
+        "SM5"
+      ]
     },
     "coins": {
       "frequent": [
-        "5 diram",
-        "10 diram",
-        "20 diram",
-        "25 diram",
         "50 diram",
         "SM1",
         "SM3",
@@ -6817,7 +6790,11 @@
       ],
       "rare": [
         "1 diram",
-        "2 diram"
+        "2 diram",
+        "5 diram",
+        "10 diram",
+        "20 diram",
+        "25 diram"
       ]
     },
     "countries": [
@@ -6971,7 +6948,8 @@
         "5 seniti",
         "10 seniti",
         "20 seniti",
-        "50 seniti"
+        "50 seniti",
+        "T$1"
       ],
       "rare": []
     },
@@ -7072,9 +7050,7 @@
         "10¢",
         "25¢"
       ],
-      "rare": [
-        "1¢"
-      ]
+      "rare": []
     },
     "countries": [
       "TT"
@@ -7092,7 +7068,7 @@
     "symbol": "TWD",
     "symbolNative": "NT$",
     "decimalDigits": 2,
-    "rounding": 0,
+    "rounding": 1,
     "flagCode": "tw",
     "units": {
       "major": {
@@ -7143,7 +7119,7 @@
     "symbol": "TZS",
     "symbolNative": "TSh",
     "decimalDigits": 2,
-    "rounding": 0,
+    "rounding": 1,
     "flagCode": "tz",
     "units": {
       "major": {
@@ -7206,10 +7182,6 @@
     },
     "banknotes": {
       "frequent": [
-        "₴1",
-        "₴2",
-        "₴5",
-        "₴10",
         "₴20",
         "₴50",
         "₴100",
@@ -7221,18 +7193,15 @@
     },
     "coins": {
       "frequent": [
-        "1 kopiyka",
-        "2 kopiyky",
-        "5 kopiyok",
-        "10 kopiyok",
-        "25 kopiyok",
         "50 kopiyok",
         "₴1",
         "₴2",
         "₴5",
         "₴10"
       ],
-      "rare": []
+      "rare": [
+        "10 kopiyok"
+      ]
     },
     "countries": [
       "UA"
@@ -7354,7 +7323,13 @@
       "PA",
       "MH",
       "FM",
-      "PW"
+      "PW",
+      "BQ",
+      "HT",
+      "IO",
+      "TC",
+      "VG",
+      "ZW"
     ]
   },
   "UYU": {
@@ -7419,7 +7394,7 @@
     "symbol": "UZS",
     "symbolNative": "сум",
     "decimalDigits": 2,
-    "rounding": 0,
+    "rounding": 1,
     "flagCode": "uz",
     "units": {
       "major": {
@@ -7434,17 +7409,16 @@
     },
     "banknotes": {
       "frequent": [
-        "сум1000",
+        "сум2000",
         "сум5000",
         "сум10000",
         "сум20000",
         "сум50000",
-        "сум100000"
+        "сум100000",
+        "сум200000"
       ],
       "rare": [
-        "сум100",
-        "сум200",
-        "сум500"
+        "сум1000"
       ]
     },
     "coins": {
@@ -7459,6 +7433,55 @@
     },
     "countries": [
       "UZ"
+    ]
+  },
+  "VED": {
+    "name": "Venezuelan Digital Bolívar",
+    "nameNative": "Bolívar digital",
+    "namePlural": "Venezuelan digital bolívars",
+    "namePluralNative": "Bolívares digitales",
+    "iso": {
+      "code": "VED",
+      "number": "926"
+    },
+    "symbol": "VED",
+    "symbolNative": "Bs.",
+    "decimalDigits": 2,
+    "rounding": 0,
+    "flagCode": "ve",
+    "units": {
+      "major": {
+        "name": "bolívar",
+        "symbol": "Bs."
+      },
+      "minor": {
+        "name": "céntimo",
+        "symbol": "",
+        "majorValue": 0.01
+      }
+    },
+    "banknotes": {
+      "frequent": [
+        "Bs.5",
+        "Bs.10",
+        "Bs.20",
+        "Bs.50",
+        "Bs.100",
+        "Bs.200",
+        "Bs.500"
+      ],
+      "rare": []
+    },
+    "coins": {
+      "frequent": [],
+      "rare": [
+        "25 céntimos",
+        "50 céntimos",
+        "Bs.1"
+      ]
+    },
+    "countries": [
+      "VE"
     ]
   },
   "VES": {
@@ -7492,16 +7515,19 @@
         "Bs.10",
         "Bs.20",
         "Bs.50",
-        "Bs.100"
+        "Bs.100",
+        "Bs.200",
+        "Bs.500"
       ],
       "rare": []
     },
     "coins": {
-      "frequent": [
-        "Bs.1",
-        "50 céntimos"
-      ],
-      "rare": []
+      "frequent": [],
+      "rare": [
+        "25 céntimos",
+        "50 céntimos",
+        "Bs.1"
+      ]
     },
     "countries": [
       "VE"
@@ -7602,15 +7628,16 @@
     },
     "coins": {
       "frequent": [
-        "VT1",
-        "VT2",
         "VT5",
         "VT10",
         "VT20",
         "VT50",
         "VT100"
       ],
-      "rare": []
+      "rare": [
+        "VT1",
+        "VT2"
+      ]
     },
     "countries": [
       "VU"
@@ -7643,7 +7670,6 @@
     },
     "banknotes": {
       "frequent": [
-        "T2",
         "T5",
         "T10",
         "T20",
@@ -7765,10 +7791,7 @@
         "25¢",
         "$1"
       ],
-      "rare": [
-        "1¢",
-        "2¢"
-      ]
+      "rare": []
     },
     "countries": [
       "AI",
@@ -7779,6 +7802,58 @@
       "KN",
       "LC",
       "VC"
+    ]
+  },
+  "XCG": {
+    "name": "Caribbean Guilder",
+    "nameNative": "Caribische gulden",
+    "namePlural": "Caribbean guilders",
+    "namePluralNative": "Caribische guldens",
+    "iso": {
+      "code": "XCG",
+      "number": "532"
+    },
+    "symbol": "XCG",
+    "symbolNative": "Cg",
+    "decimalDigits": 2,
+    "rounding": 0,
+    "flagCode": "cw",
+    "units": {
+      "major": {
+        "name": "guilder",
+        "symbol": "Cg"
+      },
+      "minor": {
+        "name": "cent",
+        "symbol": "",
+        "majorValue": 0.01
+      }
+    },
+    "banknotes": {
+      "frequent": [
+        "Cg10",
+        "Cg20",
+        "Cg50",
+        "Cg100",
+        "Cg200"
+      ],
+      "rare": []
+    },
+    "coins": {
+      "frequent": [
+        "1 cent",
+        "5 cents",
+        "10 cents",
+        "25 cents",
+        "50 cents",
+        "Cg1",
+        "Cg5"
+      ],
+      "rare": []
+    },
+    "countries": [
+      "CW",
+      "SX"
     ]
   },
   "XOF": {
@@ -7876,13 +7951,12 @@
     },
     "coins": {
       "frequent": [
-        "₣1",
-        "₣2",
         "₣5",
         "₣10",
         "₣20",
         "₣50",
-        "₣100"
+        "₣100",
+        "₣200"
       ],
       "rare": []
     },
@@ -8022,12 +8096,12 @@
     },
     "banknotes": {
       "frequent": [
-        "ZK2",
-        "ZK5",
         "ZK10",
         "ZK20",
         "ZK50",
-        "ZK100"
+        "ZK100",
+        "ZK200",
+        "ZK500"
       ],
       "rare": []
     },
@@ -8036,12 +8110,59 @@
         "5 ngwee",
         "10 ngwee",
         "50 ngwee",
-        "ZK1"
+        "ZK1",
+        "ZK2",
+        "ZK5"
       ],
       "rare": []
     },
     "countries": [
       "ZM"
+    ]
+  },
+  "ZWG": {
+    "name": "Zimbabwe Gold",
+    "nameNative": "Zimbabwe Gold",
+    "namePlural": "Zimbabwe gold",
+    "namePluralNative": "Zimbabwe Gold",
+    "iso": {
+      "code": "ZWG",
+      "number": "924"
+    },
+    "symbol": "ZWG",
+    "symbolNative": "ZiG",
+    "decimalDigits": 2,
+    "rounding": 0,
+    "flagCode": "zw",
+    "units": {
+      "major": {
+        "name": "Zimbabwe gold",
+        "symbol": "ZiG"
+      },
+      "minor": {
+        "name": "cent",
+        "symbol": "",
+        "majorValue": 0.01
+      }
+    },
+    "banknotes": {
+      "frequent": [
+        "ZiG10",
+        "ZiG20",
+        "ZiG50"
+      ],
+      "rare": []
+    },
+    "coins": {
+      "frequent": [
+        "ZiG1",
+        "ZiG2",
+        "ZiG5"
+      ],
+      "rare": []
+    },
+    "countries": [
+      "ZW"
     ]
   }
 }

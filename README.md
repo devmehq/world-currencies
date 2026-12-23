@@ -212,6 +212,8 @@ The library includes all ISO 4217 currency codes, including but not limited to:
 
 The currency data is maintained in a single JSON file (`data/world-currencies.json`) that serves as the source of truth for all language implementations. This ensures consistency across all platforms.
 
+It covers every circulating currency of ISO 4217 List One (funds, metals, test units and the out-of-circulation Salvadoran colón are left out). `python3 scripts/sync_iso_cldr.py` keeps it in step with the official sources: ISO numbers and minor units from ISO 4217 (SIX), cash rounding and the countries where each currency is legal tender from Unicode CLDR, and it drops codes ISO has withdrawn (`--check` reports without writing). Names, symbols, units and the frequently and rarely used banknotes and coins are curated, checked against each issuing central bank and the Wikipedia currency infoboxes.
+
 ## Contributing
 
 We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) for details.
