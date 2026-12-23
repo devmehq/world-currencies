@@ -22,7 +22,8 @@ class TestGetCurrency:
         usd = get_currency('USD')
         assert usd is not None
         assert usd['name'] == 'US Dollar'
-        assert usd['symbol'] == '$'
+        assert usd['symbol'] == 'USD'
+        assert usd['symbolNative'] == '$'
         assert usd['decimalDigits'] == 2
     
     def test_handle_lowercase_code(self):
@@ -171,7 +172,7 @@ class TestCurrencyClass:
         currency = Currency('USD')
         assert currency.code == 'USD'
         assert currency.name == 'US Dollar'
-        assert currency.symbol == '$'
+        assert currency.symbol == 'USD'
     
     def test_currency_attributes(self):
         currency = Currency('EUR')

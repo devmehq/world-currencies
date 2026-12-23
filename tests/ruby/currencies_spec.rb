@@ -9,7 +9,8 @@ RSpec.describe WorldCurrencies do
       usd = WorldCurrencies.get_currency('USD')
       expect(usd).not_to be_nil
       expect(usd['name']).to eq('US Dollar')
-      expect(usd['symbol']).to eq('$')
+      expect(usd['symbol']).to eq('USD')
+      expect(usd['symbolNative']).to eq('$')
       expect(usd['decimalDigits']).to eq(2)
     end
 
@@ -184,7 +185,7 @@ RSpec.describe WorldCurrencies::Currency do
       currency = WorldCurrencies::Currency.new('USD')
       expect(currency.code).to eq('USD')
       expect(currency.name).to eq('US Dollar')
-      expect(currency.symbol).to eq('$')
+      expect(currency.symbol).to eq('USD')
     end
 
     it 'handles lowercase code' do

@@ -100,7 +100,7 @@ module WorldCurrencies
     private
 
     def load_currencies
-      data_path = Pathname.new(__dir__).parent.join('data', 'world-currencies.json')
+      data_path = Pathname.new(__dir__).parent.parent.join('data', 'world-currencies.json')
       JSON.parse(File.read(data_path))
     end
   end

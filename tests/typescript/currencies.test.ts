@@ -15,7 +15,8 @@ describe('World Currencies Library', () => {
       const usd = getCurrency('USD');
       expect(usd).toBeDefined();
       expect(usd?.name).toBe('US Dollar');
-      expect(usd?.symbol).toBe('$');
+      expect(usd?.symbol).toBe('USD');
+      expect(usd?.symbolNative).toBe('$');
       expect(usd?.decimalDigits).toBe(2);
     });
 
@@ -131,8 +132,8 @@ describe('World Currencies Library', () => {
     });
 
     test('should find currencies by native name', () => {
-      const currencies = searchCurrencies('يورو');
-      expect(currencies.length).toBeGreaterThan(0);
+      const currencies = searchCurrencies('درهم إماراتي');
+      expect(currencies.map(c => c.iso.code)).toEqual(['AED']);
     });
 
     test('should be case insensitive', () => {

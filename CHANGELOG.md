@@ -15,6 +15,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Banknotes and coins brought up to date for 74 currencies (new series, demonetised notes and coins, redenominations such as the Syrian pound in 2026)
 - `scripts/sync_iso_cldr.py` syncs the ISO and CLDR fields
 
+### Fixed
+- TypeScript: `getCurrenciesByCountry`, `searchCurrencies` and the other lookups no longer trip over the JSON module's `default` key
+- Ruby: the library reads `data/world-currencies.json` from the right folder
+- Tests and README: `symbol` is the ISO code, `symbolNative` the sign (`$`)
+
 
 ### Added
 - Initial release of the World Currencies library

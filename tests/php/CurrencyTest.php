@@ -13,7 +13,7 @@ class CurrencyTest extends TestCase
         $currency = new Currency('USD');
         $this->assertEquals('USD', $currency->getCode());
         $this->assertEquals('US Dollar', $currency->getName());
-        $this->assertEquals('$', $currency->getSymbol());
+        $this->assertEquals('USD', $currency->getSymbol());
     }
 
     public function testConstructorWithLowercase(): void
@@ -39,7 +39,7 @@ class CurrencyTest extends TestCase
         $this->assertEquals('British Pound', $currency->getNameNative());
         $this->assertEquals('British pounds', $currency->getNamePlural());
         $this->assertEquals('British Pounds', $currency->getNamePluralNative());
-        $this->assertEquals('£', $currency->getSymbol());
+        $this->assertEquals('GBP', $currency->getSymbol());
         $this->assertEquals('£', $currency->getSymbolNative());
         $this->assertEquals(2, $currency->getDecimalDigits());
         $this->assertEquals(0, $currency->getRounding());
@@ -69,7 +69,7 @@ class CurrencyTest extends TestCase
     {
         $currency = new Currency('USD');
         $formatted = $currency->formatAmount(1234.56);
-        $this->assertEquals('$ 1,234.56', $formatted);
+        $this->assertEquals('USD 1,234.56', $formatted);
         
         $formattedNative = $currency->formatAmount(1234.56, true);
         $this->assertEquals('$ 1,234.56', $formattedNative);
@@ -77,12 +77,12 @@ class CurrencyTest extends TestCase
         // Test currency with 0 decimals
         $jpy = new Currency('JPY');
         $formattedJpy = $jpy->formatAmount(1234.56);
-        $this->assertEquals('¥ 1,235', $formattedJpy);
+        $this->assertEquals('JPY 1,235', $formattedJpy);
         
         // Test currency with 3 decimals
         $kwd = new Currency('KWD');
         $formattedKwd = $kwd->formatAmount(1234.567);
-        $this->assertEquals('KD 1,234.567', $formattedKwd);
+        $this->assertEquals('KWD 1,234.567', $formattedKwd);
     }
 
     public function testToArray(): void
@@ -101,8 +101,8 @@ class CurrencyTest extends TestCase
         $currency = new Currency('AUD');
         
         $this->assertEquals('Australian Dollar', $currency->name);
-        $this->assertEquals('A$', $currency->symbol);
-        $this->assertEquals(2, $currency->decimal_digits);
+        $this->assertEquals('AUD', $currency->symbol);
+        $this->assertEquals(2, $currency->decimalDigits);
         $this->assertIsArray($currency->countries);
     }
 
@@ -121,7 +121,7 @@ class CurrencyTest extends TestCase
         
         $this->assertTrue(isset($currency->name));
         $this->assertTrue(isset($currency->symbol));
-        $this->assertTrue(isset($currency->decimal_digits));
+        $this->assertTrue(isset($currency->decimalDigits));
         $this->assertFalse(isset($currency->nonexistent));
     }
 

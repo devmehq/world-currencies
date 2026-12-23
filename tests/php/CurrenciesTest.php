@@ -21,7 +21,8 @@ class CurrenciesTest extends TestCase
         $usd = $this->currencies->getCurrency('USD');
         $this->assertNotNull($usd);
         $this->assertEquals('US Dollar', $usd['name']);
-        $this->assertEquals('$', $usd['symbol']);
+        $this->assertEquals('USD', $usd['symbol']);
+        $this->assertEquals('$', $usd['symbolNative']);
         $this->assertEquals(2, $usd['decimalDigits']);
 
         // Test lowercase code

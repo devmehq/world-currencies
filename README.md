@@ -76,10 +76,10 @@ const usd = getCurrency('USD');
 console.log(usd);
 // {
 //   name: 'US Dollar',
-//   name_native: 'US Dollar',
-//   symbol: '$',
-//   symbol_native: '$',
-//   decimal_digits: 2,
+//   nameNative: 'US Dollar',
+//   symbol: 'USD',
+//   symbolNative: '$',
+//   decimalDigits: 2,
 //   countries: ['US', 'AS', 'BQ', ...],
 //   ...
 // }
@@ -99,7 +99,7 @@ from world_currencies import get_currency, get_all_currencies, get_currencies_by
 # Get specific currency
 usd = get_currency('USD')
 print(usd['name'])  # 'US Dollar'
-print(usd['symbol'])  # '$'
+print(usd['symbolNative'])  # '$'
 
 # Get all currencies
 all_currencies = get_all_currencies()
@@ -116,7 +116,7 @@ require 'world_currencies'
 # Get specific currency
 usd = WorldCurrencies.get_currency('USD')
 puts usd['name']  # 'US Dollar'
-puts usd['symbol']  # '$'
+puts usd['symbolNative']  # '$'
 
 # Get all currencies
 all_currencies = WorldCurrencies.get_all_currencies
@@ -135,7 +135,7 @@ $currencies = new Currencies();
 // Get specific currency
 $usd = $currencies->getCurrency('USD');
 echo $usd['name'];  // 'US Dollar'
-echo $usd['symbol'];  // '$'
+echo $usd['symbolNative'];  // '$'
 
 // Get all currencies
 $allCurrencies = $currencies->getAllCurrencies();
@@ -151,16 +151,16 @@ Each currency object contains the following information:
 ```json
 {
   "name": "United States Dollar",
-  "name_native": "US Dollar",
-  "name_plural": "US dollars",
-  "name_plural_native": "US Dollars",
+  "nameNative": "US Dollar",
+  "namePlural": "US dollars",
+  "namePluralNative": "US Dollars",
   "iso": {
     "code": "USD",
     "number": "840"
   },
-  "symbol": "$",
-  "symbol_native": "$",
-  "decimal_digits": 2,
+  "symbol": "USD",
+  "symbolNative": "$",
+  "decimalDigits": 2,
   "rounding": 0,
   "units": {
     "major": {

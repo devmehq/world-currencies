@@ -1,4 +1,4 @@
-import * as currenciesData from '../../data/world-currencies.json';
+import currenciesData from '../../data/world-currencies.json';
 
 export interface Currency {
   name: string;
